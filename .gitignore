@@ -1,0 +1,5 @@
+*.bak
+*.asd
+.DS_Store
+*.syx
+/FM_SYSEX_test\ Project
